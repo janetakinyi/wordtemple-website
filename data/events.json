@@ -1,16 +1,20 @@
 [
   {
-    "id": "event-1793984022",
+    "id": "event-1795520871",
     "title": "Dominion in Christ",
     "category": "REVELATION & POWER CONFERENCE",
     "dates": "6th-13th December 2026",
-    "image": "d4f646e9944046e9ae3c67d5b64deff2.jpg",
-    "image_url": "/uploads/events/d4f646e9944046e9ae3c67d5b64deff2.jpg",
-    "filename": "d4f646e9944046e9ae3c67d5b64deff2.jpg",
+    "image": "6ff4235568514a7a9ccb3e4d9cb5143b.jpg",
+    "image_url": "/uploads/events/6ff4235568514a7a9ccb3e4d9cb5143b.jpg",
+    "filename": "6ff4235568514a7a9ccb3e4d9cb5143b.jpg",
     "scripture": "Colossians 1:16",
-    "verse_text": "",
-    "host": "Apostle MIchael Wambua",
-    "guest_speakers": [],
+    "verse_text": " For in him all things were created: things in heaven and on earth, visible and invisible, whether thrones or powers or rulers or authorities; all things have been created through him and for him.",
+    "host": "Apostle MIchael  and Reverend Bancy Wambua",
+    "guest_speakers": [
+      "Bishop Jericho Mbunduu",
+      "Apostle Nick Musembi",
+      "Apostle Samuel Mulumbi"
+    ],
     "venue": "Eastleigh, 1st Avenue, 3rd Street, Nairobi"
   }
 ]
